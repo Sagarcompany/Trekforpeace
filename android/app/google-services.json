@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "325137654893",
+    "project_id": "pottery-house-33a71",
+    "storage_bucket": "pottery-house-33a71.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:325137654893:android:0d221c80687531699c8b64",
+        "android_client_info": {
+          "package_name": "com.example.trekkers"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "325137654893-0vkahabgemejonu2hjhb61b78f0u545e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwsW8mxlzdRYScXa8eUMgyUvQrfydaAAY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "325137654893-0vkahabgemejonu2hjhb61b78f0u545e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
